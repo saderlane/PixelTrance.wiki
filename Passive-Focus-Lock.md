@@ -4,6 +4,8 @@ The **Passive Focus Lock** system is one of the core hypnosis mechanics in *Pixe
 
 This mechanic rewards players who strategically maintain visual presence or proximity, creating a slow-burn path toward trance.
 
+*Note: currently the gain on this is very high for testing purposes, and will be lowered.*
+
 ---
 
 ## How It Works
