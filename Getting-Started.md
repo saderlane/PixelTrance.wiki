@@ -1,5 +1,3 @@
-# Getting Started
-
 This page walks you through hypnotizing your first mob.
 
 ---
