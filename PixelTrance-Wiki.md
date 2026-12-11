@@ -1,5 +1,3 @@
-# PixelTrance Wiki
-
 **PixelTrance** brings hypnosis to Minecraft!
 
 > **Early development (v0.1.4).** This wiki covers what's **in the mod right now**. Features that are still planned are marked as such, and you can follow their progress on the Roadmap.
