@@ -1,5 +1,3 @@
-# Trance States
-
 It wouldn't be a hypnosis mod if hypnosis didn't do anything.
 
 ---
