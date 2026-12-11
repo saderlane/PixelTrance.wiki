@@ -1,5 +1,3 @@
-# Trance Meter
-
 Every player and mob in PixelTrance has two values:
 
 | Meter | What it means |
